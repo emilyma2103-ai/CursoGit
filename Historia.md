@@ -29,19 +29,15 @@ Cada una de las personas enviadas tiene diferentes habilidades que los mantendr�
 1. **Capitán / Comandante**
 • Habilidades: Liderazgo, diplomacia, táctica y toma de decisiones bajo presión.
 • Rol en el juego: Mejora la moral o estadísticas del equipo, negocia con facciones alienígenas y desbloquea opciones de diálogo clave.
-
 2. **Ingeniero / Mecánico**
 • Habilidades: Reparación estructural, gestión de energía, fabricación y hackeo básico.
 • Rol en el juego: Mantiene operativas las salas de la nave (motores, escudos, soporte vital), apaga incendios y mejora el equipamiento.
-
 3. **Piloto / Navegante**
 • Habilidades: Maniobras evasivas, cálculo de rutas, lectura de radares y manejo de drones o naves auxiliares.
 • Rol en el juego: Permite esquivar asteroides o ataques enemigos, ahorrar combustible y descubrir puntos de interés ocultos en el mapa estelar.
-
 4. **Médico / Científico**
 Habilidades: Primeros auxilios, cirugía, investigación biológica, análisis de muestras y control de cuarentenas.
 Rol en el juego: Cura heridas o estados alterados de la tripulación, investiga artefactos alienígenas y desarrolla mejoras tecnológicas o curas.
-
 5. **Especialista en Seguridad / Artillero**
 • Habilidades: Manejo de armas de la nave, combate cuerpo a cuerpo/distancia, defensa contra abordajes y demoliciones.
 
@@ -55,7 +51,7 @@ luminiscentes como una línea que baja desde el cuello, por la columna, brazos y
 
 
 
-Cuando se topan con uno de ellos en vez de atacar a los astronautas, huyen de ellos, pero no como si les tuvieran miedo, sino como si ya realizarán su cometido y debieran irse rápido. Los astronautas no tienen idea de que está pasando, así que van en busca de sobrevivientes. 
+Cuando se topan con uno de ellos en vez de atacar a los astronautas, huyen de ellos, pero no como si les tuvieran miedo, sino como si ya realizarán su cometido y debieran irse rápido. Los astronautas no tienen idea de que está pasando, así que van en busca de sobrevivientes.
 
 
 
@@ -77,7 +73,7 @@ En el camino descubrirán nuevos planetas, nuevas aventuras y al final terminar�
 
 
 
-**Datos:**
+**Datos científicos:**
 
 
 
@@ -86,4 +82,6 @@ Propulsión del cohete: combina la propulsión por fusión nuclear (para el empu
 
 
 "Tenebrae" viene del latín oscuridad
+
+
 
