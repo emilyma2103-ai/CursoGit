@@ -71,7 +71,11 @@ Con esto los astronautas emprenden su viaje tras los aliens.
 
 En el camino descubrirán nuevos planetas, nuevas aventuras y al final terminarán en el planeta de esas bestias a las que llamaron "Tenebraes" y descubrirán que querían los niños para crear más de su especie. Pues resulta que ellos se reproducen normalmente, sino que ellos deben cambiar de huésped cada cierto tiempo, y para ello buscan a una especie que sea apta, pero solo pueden hacerlo con las crías de esa especie pues si crecen mucho dejan de ser moldeables para soportarlos. Por eso se llevaron a los niños, y fueron ellos los que también destruyeron la tierra, para que la gente saliera al espacio porque sabían que los humanos eran seres vivos aptos para contenerlos y en medio del caos de la destrucción también pudieron llevarse niños y adueñarse de sus cuerpos. Por eso tienen formas humanas más grandes y alargadas, porque el cuerpo base es de humanos.
 
+**Tipo de video juego**
 
+De exploración, aventura y pelea
+
+Que sea de máximo 5 jugadores
 
 **Datos científicos:**
 
